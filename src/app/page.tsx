@@ -1,103 +1,98 @@
 import Image from "next/image";
 
-export default function Home() {
+const BoardingPassPage = () => {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <main className="flex min-h-screen items-center justify-center bg-orange-500 p-4 font-sans">
+      <article className="flex w-full max-w-4xl rounded-2xl bg-white shadow-xl overflow-hidden">
+        <section className="relative p-6 border-r-2 border-dashed border-slate-300">
+          <figure className="flex items-center justify-center h-full">
+            <img src="/qr-code.svg" alt="QR code" className="h-50 w-50" />
+          </figure>
+          <div className="absolute -right-[11px] top-[-9px] h-5 w-5 rounded-full bg-orange-500"></div>
+          <div className="absolute -right-[11px] bottom-[-9px] h-5 w-5 rounded-full bg-orange-500"></div>
+        </section>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
+        <section className="flex flex-1 flex-col justify-between p-8">
+          <header className="flex flex-col">
+            <div className="flex items-center justify-between">
+              <div className="text-left">
+                <p className="text-sm text-slate-500">Mumbai, India</p>
+                <p className="text-5xl font-extrabold text-slate-800">BOM</p>
+              </div>
+
+              <figure className="flex-shrink-0">
+                <img
+                  src="/airplane.svg"
+                  alt="airplane icon"
+                  className="h-8 w-8 text-slate-400"
+                />
+              </figure>
+
+              <div className="text-right">
+                <p className="text-sm text-slate-500">Amsterdam, Netherlands</p>
+                <p className="text-5xl font-extrabold text-slate-800">AMS</p>
+              </div>
+            </div>
+
+            <div className="mt-2 w-full border-b-2 border-dotted border-slate-300"></div>
+
+            <div className="mt-2 flex justify-between">
+              <time
+                dateTime="2025-07-27T01:00"
+                className="text-sm text-slate-500"
+              >
+                Wed, July 27th 1:00 AM
+              </time>
+              <time
+                dateTime="2025-07-27T08:30"
+                className="text-sm text-slate-500"
+              >
+                Thu, July 27th 8:30 AM
+              </time>
+            </div>
+          </header>
+
+          <footer className="mt-8">
+            <dl className="flex justify-between">
+              <div>
+                <dt className="text-sm uppercase text-slate-500">Passenger</dt>
+                <dd className="font-semibold text-slate-800">Nikita Sharma</dd>
+              </div>
+              <div>
+                <dt className="text-sm uppercase text-slate-500">Seat</dt>
+                <dd className="font-semibold text-slate-800">4A</dd>
+              </div>
+              <div>
+                <dt className="text-sm uppercase text-slate-500">Terminal</dt>
+                <dd className="font-semibold text-slate-800">D</dd>
+              </div>
+              <div>
+                <dt className="text-sm uppercase text-slate-500">Gate</dt>
+                <dd className="font-semibold text-slate-800">32</dd>
+              </div>
+              <div>
+                <dt className="text-sm uppercase text-slate-500">Boarding</dt>
+                <dd className="font-semibold text-slate-800">12:40 PM</dd>
+              </div>
+            </dl>
+          </footer>
+        </section>
+
+        <section className="flex w-24 flex-col items-center justify-between bg-[#0A1D4A] p-4 text-white">
+          <p className="text-sm font-bold uppercase tracking-wider [writing-mode:vertical-rl] [text-orientation:mixed] rotate-180">
+            Boarding Pass
+          </p>
+          <figure className="flex items-center h-full">
+            <img
+              src="/jet-airways-logo.svg"
+              alt="Jet Airways logo"
+              className="h-30 w-24 rotate-270"
             />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
-        </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+          </figure>
+        </section>
+      </article>
+    </main>
   );
-}
+};
+
+export default BoardingPassPage;
